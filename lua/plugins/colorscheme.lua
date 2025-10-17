@@ -5,11 +5,11 @@ return {
     vim.g.sonokai_enable_italic = "1"
     vim.g.sonokai_transparent_background = "1"
     vim.g.sonokai_float_style = "dim"
-    -- vim.g.sonokai_style = "andromeda"
+    vim.g.sonokai_style = "andromeda"
     vim.g.sonokai_better_performance = 1
-    vim.g.sonokai_style = "shusia"
+    -- vim.g.sonokai_style = "shusia"
     vim.cmd.colorscheme("sonokai")
-    vim.cmd([[highlight StatusLine guibg=NONE gui=bold]])
+    -- vim.cmd([[highlight StatusLine guibg=NONE gui=bold]])
     vim.cmd([[highlight CursorLineNr guifg=#fafa07 gui=bold]])
     -- vim.api.nvim_set_hl(0, "CursorLine", { bg = "NONE" })
     -- vim.cmd([[highlight LineNr guifg=#999999]])

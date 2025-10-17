@@ -3,10 +3,18 @@
 return {
   {
     "gbprod/yanky.nvim",
-    enabled = true,
+    enabled = false,
   },
   {
     "mfussenegger/nvim-dap",
-    enabled = true,
+    enabled = false,
+  },
+  {
+    "nvimdev/dashboard-nvim",
+    enabled = false,
+  },
+  {
+    "nvim-lualine/lualine.nvim",
+    enabled = false,
   },
 }

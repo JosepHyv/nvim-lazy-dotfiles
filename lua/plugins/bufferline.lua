@@ -1,24 +1,17 @@
-if true then
-  return {}
-end
 return {
   "akinsho/bufferline.nvim",
   dependencies = { "sainnhe/sonokai" },
-  opts = function()
-    local bufferline = require("bufferline")
-    return {
-      options = {
-        mode = "buffers",
-        -- style_preset = bufferline.style_preset.minimal,
-        style_preset = {
-          bufferline.style_preset.no_italic,
-          bufferline.style_preset.no_bold,
-        },
-        separator_style = "padded_slant",
-        always_show_bufferline = false,
-      },
-    }
-  end,
+  event = "VeryLazy",
+  opts = {
+
+    options = {
+      mode = "buffers",
+      -- style_preset = bufferline.style_preset.minimal,
+      show_buffer_close_icons = false,
+      show_close_icon = false,
+      always_show_bufferline = false,
+    },
+  },
 
   -- config = function(_, opts)
   --   -- Primero, aplicamos las 'opts' de arriba
