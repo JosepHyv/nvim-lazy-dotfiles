@@ -2,7 +2,11 @@
 
 return {
   {
-    "yanky.nvim",
-    disable = true,
+    "gbprod/yanky.nvim",
+    enabled = true,
+  },
+  {
+    "mfussenegger/nvim-dap",
+    enabled = true,
   },
 }
