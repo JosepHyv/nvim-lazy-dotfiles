@@ -88,4 +88,21 @@ return {
       },
     },
   },
+  {
+    "nvim-tree/nvim-tree.lua",
+    enabled = true,
+    opts = {
+      view = {
+        side = "right",
+      },
+    },
+  },
+  {
+    "nvim-telescope/telescope.nvim",
+    enabled = true,
+    keys = {
+      { "<leader>p", "<cmd>Telescope find_files<cr>", desc = "Find files" },
+      { "<leader>b", "<cmd>Telescope buffers<cr>", desc = "Find buffers" },
+    },
+  },
 }

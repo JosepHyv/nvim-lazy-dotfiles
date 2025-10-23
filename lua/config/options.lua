@@ -16,6 +16,7 @@ opt.backup = false
 opt.termguicolors = true
 opt.number = true
 opt.autoindent = true
+opt.smartindent = true
 opt.wrap = true
 opt.tabstop = 4
 opt.softtabstop = 4
