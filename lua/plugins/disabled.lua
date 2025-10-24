@@ -39,13 +39,6 @@ return {
     "nvimdev/dashboard-nvim",
     enabled = false,
   },
-    {
-        "mini.indentscope", 
-        enabled = false,
-    },
-    {
-
-        "lukas-reineke/indent-blankline.nvim",
-        enabled = false,
-    }
+    { "lukas-reineke/indent-blankline.nvim", enabled = false },
+  { "nvim-mini/mini.indentscope", enabled = false },
 }
