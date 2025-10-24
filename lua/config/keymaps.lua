@@ -13,3 +13,5 @@ vim.keymap.set("n", "<leader>P", '"+P', { desc = "Paste back from clipboard" })
 vim.keymap.set("v", "<leader>p", '"+p', { desc = "Paste from clipboard" })
 
 vim.keymap.set({ "n", "v" }, "<leader>d", '"+d', { remap = true, desc = "Cut to clipboard" })
+
+vim.keymap.set("n", "gl", vim.diagnostic.open_float, { desc = "Show diagnostics in a floating window" })

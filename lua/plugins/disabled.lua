@@ -24,11 +24,11 @@ return {
     enabled = false,
   },
   {
-    "lukas-reineke/indent-blankline.nvim",
+    "gbprod/yanky.nvim",
     enabled = false,
   },
   {
-    "gbprod/yanky.nvim",
+    "folke/flash.nvim",
     enabled = false,
   },
   {
@@ -39,4 +39,13 @@ return {
     "nvimdev/dashboard-nvim",
     enabled = false,
   },
+    {
+        "mini.indentscope", 
+        enabled = false,
+    },
+    {
+
+        "lukas-reineke/indent-blankline.nvim",
+        enabled = false,
+    }
 }
